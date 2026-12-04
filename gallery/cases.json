@@ -1,0 +1,79 @@
+[
+  {
+    "index": 0,
+    "id": "1fe8c605c46fabf586f94e4e3a8ba2b19fbc9bb4dec7d0a8460e9d576cbf524e_0",
+    "seed": 42,
+    "prompt": "Three people having a picnic under two trees.",
+    "title": "Picnic under two trees",
+    "note": "The extra partial figure at the right complicates the requested count.",
+    "selection": "Fixed test example",
+    "baseline_clip": "30.277082443237305",
+    "lora_clip": "31.185821533203125"
+  },
+  {
+    "index": 1,
+    "id": "cc7c651cf5f6ccabb01bcdd1de494e49a8a2f29747b7d40aa083ae0fe5a8071b_0",
+    "seed": 43,
+    "prompt": "One person stands and another sits on the summit of a mountain.",
+    "title": "At the summit",
+    "note": "LoRA adds a second person. Both appear seated, although the caption asks one to stand.",
+    "selection": "Fixed test example",
+    "baseline_clip": "30.054664611816406",
+    "lora_clip": "31.59039878845215"
+  },
+  {
+    "index": 2,
+    "id": "fa1a7288b303e120897e276e685f8fd792c11250fe499d1826dba7cd119fecc3_0",
+    "seed": 44,
+    "prompt": "Biker doing a trick in air.",
+    "title": "An airborne bicycle trick",
+    "note": "Both outputs convey motion. The bicycle frame and overlapping wheels are difficult to interpret.",
+    "selection": "Fixed test example",
+    "baseline_clip": "33.1368408203125",
+    "lora_clip": "33.01413345336914"
+  },
+  {
+    "index": 3,
+    "id": "f5e9b7d1d6fc8ed7b3873730661f4d79333473c41f43ec78c9aa9921bf775710_0",
+    "seed": 45,
+    "prompt": "two boys play soccer in the rain.",
+    "title": "Soccer in the rain",
+    "note": "Both scenes show two children and a ball. In the LoRA image the ball appears close to a hand.",
+    "selection": "Fixed test example",
+    "baseline_clip": "37.24120330810547",
+    "lora_clip": "37.21141052246094"
+  },
+  {
+    "index": 296,
+    "id": "5eab872b6f64ca06d2b433c62e46bb41709582770f87206237861a5127753b98_0",
+    "seed": 338,
+    "prompt": "A man wearing a black beanie is standing in front of a store called Andre.",
+    "title": "The storefront sign",
+    "note": "The safety checker replaced the baseline output. LoRA recovers a storefront and a beanie, but the sign misspells the name.",
+    "selection": "Selected diagnostic",
+    "baseline_clip": "22.465139389038086",
+    "lora_clip": "38.05076217651367"
+  },
+  {
+    "index": 58,
+    "id": "fffe2fb2d626c9735adb9064392e3f514764ddb8cfad618f9ff2c4a334ad82ff_0",
+    "seed": 100,
+    "prompt": "A black dog jumps into a pool that has many yellow balls in it.",
+    "title": "A pool of yellow balls",
+    "note": "The baseline shows one black dog in the pool. LoRA adds a second dog and several yellow objects look flat. The baseline has the higher CLIP score.",
+    "selection": "Selected diagnostic",
+    "baseline_clip": "43.68752670288086",
+    "lora_clip": "38.92451477050781"
+  },
+  {
+    "index": 18,
+    "id": "9dc7b0706bb225dcb4f2c317614b458100749b70dd55ba3445db0e7fc4875679_0",
+    "seed": 60,
+    "prompt": "A dog is wading in a river with a towel in its mouth.",
+    "title": "A dog in the river",
+    "note": "LoRA gives the dog a pale object to hold. Its mesh-like texture leaves the requested towel ambiguous, even though the CLIP score rises.",
+    "selection": "Selected diagnostic",
+    "baseline_clip": "32.0230712890625",
+    "lora_clip": "34.81816101074219"
+  }
+]
